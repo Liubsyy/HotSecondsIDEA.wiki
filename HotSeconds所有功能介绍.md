@@ -4,7 +4,7 @@
 # 2. 功能介绍
 ## 2.1 插件安装
 
-### [HotSecondsServer安装](https://github.com/thanple/HotSecondsIDEA/blob/master/install/%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3.md)
+### [点击这里-HotSecondsServer安装](https://github.com/thanple/HotSecondsIDEA/blob/master/install/%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3.md)
 
 ### HotSecondsClient安装
 
