@@ -4,9 +4,9 @@
 # 2. 功能介绍
 ## 2.1 插件安装
 
-**HotSecondsServer安装**<br><https://github.com/thanple/HotSecondsIDEA/blob/master/install/%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3.md>
+### [HotSecondsServer安装](https://github.com/thanple/HotSecondsIDEA/blob/master/install/%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3.md)
 
-**HotSecondsClient安装**<br>
+### HotSecondsClient安装
 
 在IDEA的Plugins->Marketplace中搜索HotSecondsClient，下载安装即可
 
