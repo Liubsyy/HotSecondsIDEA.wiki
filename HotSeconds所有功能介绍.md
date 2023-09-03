@@ -10,18 +10,18 @@
 
 在IDEA的Plugins->Marketplace中搜索HotSecondsClient，下载安装即可
 
-![](./img/marketplace.png)
+![](https://github.com/thanple/HotSecondsIDEA/blob/master/img/wiki//marketplace.png)
 
 
 安装完后，底部可以看到HotSecondsClient控制台，另外在Run菜单和Debug旁边也有快捷按钮，但是控制台是最全的
 
-![](./img/consoleview.png)
+![](https://github.com/thanple/HotSecondsIDEA/blob/master/img//wiki/consoleview.png)
 
 
 
 IDEA最新版UI在Debug旁边显示不出来，其他地方都是有的
 
-![](./img/newui.png)
+![](https://github.com/thanple/HotSecondsIDEA/blob/master/img/wiki/newui.png)
 
 
 
@@ -29,7 +29,7 @@ IDEA最新版UI在Debug旁边显示不出来，其他地方都是有的
 
 点击HotSecondsClient控制台->HotSeconds Settings->Settings，弹出配置框，可以配置远程ip，端口和路径映射
 
-![](./img/config.png)
+![](https://github.com/thanple/HotSecondsIDEA/blob/master/img/wiki/config.png)
 
 **路径映射(Path mappings)** 
 - class: 可以不用配置，默认上传到服务器的remote_src目录
@@ -39,7 +39,7 @@ IDEA最新版UI在Debug旁边显示不出来，其他地方都是有的
 <br>
 配置完之后，点击Start HotSeconds连接远程服务器，连接成功之后，会出现批量热部署的按钮。
 
-![](./img/startup.png)
+![](https://github.com/thanple/HotSecondsIDEA/blob/master/img/wiki/startup.png)
 
 
 ## 2.3 单文件热更新
@@ -47,14 +47,14 @@ IDEA最新版UI在Debug旁边显示不出来，其他地方都是有的
 ### 2.3.1 java文件热更新
 
 在打开的java文件上右键，选中 Hot swap this file to remote，会先编译，编译完后会将class文件(包括内部类)热更新到远程服务器
-![](./img/hotswapfile.png)
+![](https://github.com/thanple/HotSecondsIDEA/blob/master/img/wiki/hotswapfile.png)
 
 如果没有语法错误，但是遇到编译失败，可以先Build一下工程，再试一下热更新。
 
 ### 2.3.2 资源文件热更新
 在资源文件上右键也可以选择 Hot swap this file to remote，那么资源文件是怎么实现热部署的呢？
 这里是根据Path mappings中的路径映射，将本地的资源文件热部署到远程对应目录
-![](./img/config.png)
+![](https://github.com/thanple/HotSecondsIDEA/blob/master/img/wiki/config.png)
 
 但是资源文件非常复杂，比如xml ,html, css, js，properties等等文件，框架也非常的多，又是怎么实现热部署的呢？
 <br>
@@ -65,13 +65,13 @@ IDEA最新版UI在Debug旁边显示不出来，其他地方都是有的
 在打开的jar上面右键，可以看到两个选项，Hot deploy the Jar to remote 和 Hot swao this file to remote。
 <br>
 前者是将整个jar的所有class热部署的服务器，后者只热更新选中的class。
-![](./img/hotjar.png)
+![](https://github.com/thanple/HotSecondsIDEA/blob/master/img/wiki/hotjar.png)
 
 
 ### 2.3.4 远程编译并热部署
 在java文件上右键选中 Hot swap this file to remote，会在本地编译然后热更新到远程，但是有的时候本地编译并不方便，比如本地和远程服务器的JDK版本可能存在巨大的差异，这个时候就需要远程编译了。
 <br>
-![](./img/remotecompilation.png)
+![](https://github.com/thanple/HotSecondsIDEA/blob/master/img/wiki/remotecompilation.png)
 
 在java文件上右键，选择Remote compilation and hot swap 可以在远端编译并热更新。
 
@@ -81,18 +81,18 @@ IDEA最新版UI在Debug旁边显示不出来，其他地方都是有的
 点击HotSecondsClient控制台上的批量热部署按钮，弹出批量热部署修改的文件的面板，可以将修改的文件批量热部署到远程。
 <br>
 其中resource同2.3.2，也是需要配置Path mappings。
-![](./img/batch_hot_reloading.png)
+![](https://github.com/thanple/HotSecondsIDEA/blob/master/img/wiki/batch_hot_reloading.png)
 
 
 ## 2.5 自动热部署
 
 在配置框中选中Auto deployment，只要修改了资源文件并保存，就可以将资源文件自动热部署到远程服务器。
-![](./img/auto_hot.png)
+![](https://github.com/thanple/HotSecondsIDEA/blob/master/img/wiki/auto_hot.png)
 
 
 ## 2.6 远程执行函数
 在静态无参函数上，右键，选择Run method on remote server，可以在远程服务器上触发这个函数并返回到本地控制台，如果是对象会转换成json字符串。
-![](./img/remotemethod.png)
+![](https://github.com/thanple/HotSecondsIDEA/blob/master/img/wiki/remotemethod.png)
 
 那么如果是非静态，或者有参数的方法该如何调用呢？
 <br>
@@ -120,7 +120,7 @@ https://github.com/Liubsyy/HotSecondsExtension
 
 设置里面可以选择多语言支持
 
-![language.png](https://p1-juejin.byteimg.com/tos-cn-i-k3u1fbpfcp/a044a0c251c448dc89be7d29258c5a02~tplv-k3u1fbpfcp-jj-mark:0:0:0:0:q75.image#?w=270&h=219&s=10806&e=png&b=3c3f41)
+![language.png](https://github.com/thanple/HotSecondsIDEA/blob/master/img/wiki/language.png)
 
 
 ## 2.9 多IP支持
@@ -128,7 +128,7 @@ https://github.com/Liubsyy/HotSecondsExtension
 
 
 
-![multiIp.png](https://p3-juejin.byteimg.com/tos-cn-i-k3u1fbpfcp/bca095925e5549b398b4173257873fe3~tplv-k3u1fbpfcp-jj-mark:0:0:0:0:q75.image#?w=261&h=188&s=8719&e=png&b=f9f9f9)
+![multiIp.png](https://github.com/thanple/HotSecondsIDEA/blob/master/img/wiki/multiIp.png)
 
 # 3.支持范围
 
