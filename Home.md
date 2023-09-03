@@ -7,6 +7,7 @@
 4. 支持远程执行静态无参函数功能，不用调HTTP和RPC接口就能触发某代码。
 5. 支持自定义扩展。
 
+
 ## [所有功能介绍](https://github.com/thanple/HotSecondsIDEA/wiki/HotSeconds%E6%89%80%E6%9C%89%E5%8A%9F%E8%83%BD%E4%BB%8B%E7%BB%8D)
 
 
