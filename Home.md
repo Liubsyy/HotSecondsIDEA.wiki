@@ -1,4 +1,4 @@
-这里是HotSeconds插件的首页，将为你打开HotSeconds的新世界的大门
+这里是HotSeconds插件的首页，即将为你打开HotSeconds新世界的大门
 
 ## HotSeconds 能做什么？
 1. Java远程热部署代码，包括修改代码块，新增字段，新增方法，新增类，支持单文件热更新以及批量热部署。
