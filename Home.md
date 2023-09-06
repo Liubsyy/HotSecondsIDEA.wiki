@@ -7,6 +7,11 @@
 4. 支持远程执行静态无参函数功能，不用调HTTP和RPC接口就能触发某代码。
 5. 支持自定义扩展。
 
+## 常见问题和解决方案
+1. 服务端启动失败问题，jdk版本和dcevm版本不一致，请先确保版本是一致的，如果报错Must use the serial GC这一类问题，请把用GC收集器的参数先删掉，包括 -XX:+UseParNewGC, -XX:+UseConcMarkSweepGC，-XX:ParallelGCThreads 这一类的参数都删掉
+2. 连接服务器失败报错，但是报错ip和远程ip不一致，升级到HotSecondsServer-future2版本以上，然后在服务端加上启动参数 -Djava.rmi.server.hostname=远程ip 
+
+
 
 ## [点击这里-所有功能介绍](https://github.com/thanple/HotSecondsIDEA/wiki/HotSeconds%E6%89%80%E6%9C%89%E5%8A%9F%E8%83%BD%E4%BB%8B%E7%BB%8D)
 
