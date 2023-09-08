@@ -6,6 +6,8 @@
 3. 支持一些框架的热更新，比如Spring, SpringMVC，SpringBoot，MyBatis等。
 4. 支持远程执行静态无参函数功能，不用调HTTP和RPC接口就能触发某代码。
 5. 支持自定义扩展。
+### [点击这里-所有功能介绍](https://github.com/thanple/HotSecondsIDEA/wiki/HotSeconds%E6%89%80%E6%9C%89%E5%8A%9F%E8%83%BD%E4%BB%8B%E7%BB%8D)
+### [点击这里-安装文档](https://github.com/thanple/HotSecondsIDEA/blob/master/install/%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3.md)
 
 ## 常见问题和解决方案
 1. 服务端启动失败问题，jdk版本和dcevm版本不一致，请先确保版本是一致的，如果报错Must use the serial GC这一类问题，请把用GC相关的jvm参数都删掉，包括但不限于 -XX:+UseParNewGC, -XX:+UseConcMarkSweepGC，-XX:ParallelGCThreads ,-XX:+UseCMSCompactAtFullCollection ,-XX:CMSInitiatingOccupancyFraction 等等，如果启动不起来也没有报错日志一般就是参数没删干净，如果不确定可以先只加最基本的jvm参数看看能不能起来。
@@ -13,9 +15,5 @@
 3. 连接远程正常，但是热加载任何一个类报错或者报错Can't find classloader in server,please check hot-seconds-remote.xml，一般是hot-seconds-remote.xml中的classloader配错了，可以远程断点，然后随便找个类A，看看A.class.getClassLoader()是哪个，填到配置文件即可。
 
 
-### [点击这里-所有功能介绍](https://github.com/thanple/HotSecondsIDEA/wiki/HotSeconds%E6%89%80%E6%9C%89%E5%8A%9F%E8%83%BD%E4%BB%8B%E7%BB%8D)
-
-
-### [点击这里-安装文档](https://github.com/thanple/HotSecondsIDEA/blob/master/install/%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3.md)
 
 
