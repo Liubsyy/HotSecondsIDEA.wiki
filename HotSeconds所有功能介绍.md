@@ -77,12 +77,15 @@ IDEA最新版UI在Debug旁边显示不出来，其他地方都是有的
 
 
 ## 2.4 批量热部署
-
+最低版本要求: HotSecondsClient1.8.0+HotSecondsServer-future
+<br>
 点击HotSecondsClient控制台上的批量热部署按钮，弹出批量热部署修改的文件的面板，可以将修改的文件批量热部署到远程。
 <br>
 其中resource同2.3.2，也是需要配置Path mappings。
 ![](https://github.com/thanple/HotSecondsIDEA/blob/master/img/wiki/batch_hot_reloading.png)
 
+<br>
+HotSecondsClient1.8.3增加了根据Git/SVN变更记录来提交修改的文件.
 
 ## 2.5 自动热部署
 
