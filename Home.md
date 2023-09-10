@@ -1,11 +1,13 @@
 这里是HotSeconds插件的首页，即将为你打开HotSeconds新世界的大门
 
 ## HotSeconds 能做什么？
-1. Java远程热部署代码，包括修改代码块，新增字段，新增方法，新增类，支持单文件热更新以及批量热部署。
-2. 支持一些资源文件的上传和热部署（需要刷新缓存逻辑）。
-3. 支持一些框架的热更新，比如Spring, SpringMVC，SpringBoot，MyBatis等。
-4. 支持远程执行静态无参函数功能，不用调HTTP和RPC接口就能触发某代码。
-5. 支持自定义扩展。
+1. Java远程热部署代码，包括修改代码块，新增字段，新增方法，新增类，以及动态代理类。
+2. 支持热部署jar包中的.class和热部署整个jar包。
+3. 支持一些资源文件的上传和热部署（需要刷新缓存逻辑）。
+4. 支持单文件热更新,  批量热部署文件修改文件，批量热部署git/svn差异文件，支持远程编译，支持自动热部署资源文件。
+4. 支持一些框架的热更新，比如Spring, SpringMVC，SpringBoot，MyBatis等。
+5. 支持远程执行静态无参函数功能（非静态和有参函数都可以通过静态无参函数调用），这样不用调HTTP和RPC接口就能触发某代码，结果会返回到控制台，配合热部署代码可以做到上天入地无所不能。
+6. 支持自定义扩展。
 #### [点击这里-所有功能介绍](https://github.com/thanple/HotSecondsIDEA/wiki/HotSeconds%E6%89%80%E6%9C%89%E5%8A%9F%E8%83%BD%E4%BB%8B%E7%BB%8D)
 #### [点击这里-安装文档](https://github.com/thanple/HotSecondsIDEA/blob/master/install/%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3.md)
 <br>
