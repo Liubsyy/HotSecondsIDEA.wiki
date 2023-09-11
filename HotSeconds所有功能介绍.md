@@ -113,9 +113,9 @@ IDEA最新版UI在Debug旁边显示不出来，其他地方都是有的
 前面提到资源文件上传完以后，该如何扩展自定义的刷新缓存的逻辑呢？ <br>
 其实不管是java文件还是资源文件，服务器安装包里面提供了一个IHotExtHandler文件，拷贝到工程里面，实现这个接口，然后配置到hot-seconds-remote.xml就行了。 <br>IHotExtHandler接口有两个函数，preHandle和afterHandle，前者是同步执行，后者是异步执行的。
 
-`void preHandle(ClassLoader classLoader, String path, byte[] content);`
-
-`void afterHandle(ClassLoader classLoader, Class<?> classz, String path, byte[] content);`
+>void preHandle(ClassLoader classLoader, String path, byte[] content);
+>
+>void afterHandle(ClassLoader classLoader, Class<?> classz, String path, byte[] content);
 
 更多的框架支持详见扩展项目：
 https://github.com/Liubsyy/HotSecondsExtension
