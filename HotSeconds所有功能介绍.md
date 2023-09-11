@@ -87,7 +87,7 @@ IDEA最新版UI在Debug旁边显示不出来，其他地方都是有的
 
 <br>
 
-* HotSecondsClient1.8.3增加了根据Git/SVN变更记录来提交修改的文件.
+* HotSecondsClient1.8.3增加了Git/SVN差异文件热部署.
 
 <br>
 
