@@ -63,7 +63,7 @@ IDEA最新版UI在Debug旁边显示不出来，其他地方都是有的
 
 ### 2.3.3 jar包热更新
 
-在打开的jar上面右键，可以看到两个选项，Hot deploy the Jar to remote 和 Hot swao this file to remote。
+在打开的jar上面右键，可以看到两个选项，Hot deploy the Jar to remote 和 Hot swap this file to remote。
 <br>
 前者是将整个jar的所有class热部署的服务器，后者只热更新选中的class。
 ![](https://github.com/thanple/HotSecondsIDEA/blob/master/img/wiki/hotjar.png)
