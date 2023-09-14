@@ -37,6 +37,12 @@ jdk版本和dcevm版本不一致，请先确保版本是一致的。
 先确保第2步中的参数都是正确的，如果都改完了，还是有问题<br>
 先用jps看看是哪个进程pid，然后用jstack -l pid > 1.log，搜索deadlock看看有没有具体的报错，报错信息可以发一下。
 
+
+* 目前发现Tomcat7可能存在死锁问题(不是一定)，加上参数excludedClassLoaderPatterns可以解决，完整参数段为（注意是英文逗号不要中文逗号）
+```
+hotconf=$path2/hot-seconds-remote.xml,excludedClassLoaderPatterns=org.apache.catalina.loader.StandardClassLoader
+```
+
 ###### 服务器启动成功后有日志
 
 > HotDeployService热部署服务启动成功
