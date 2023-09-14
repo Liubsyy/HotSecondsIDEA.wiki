@@ -43,8 +43,7 @@ jdk版本和dcevm版本不一致，请先确保版本是一致的。
 hotconf=$path2/hot-seconds-remote.xml,excludedClassLoaderPatterns=org.apache.catalina.loader.StandardClassLoader
 ```
 
-###### 服务器启动成功后有日志
-
+**服务器启动成功后有日志**
 > HotDeployService热部署服务启动成功
 
 
