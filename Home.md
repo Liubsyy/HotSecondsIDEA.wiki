@@ -54,5 +54,5 @@ hotconf=$path2/hot-seconds-remote.xml,excludedClassLoaderPatterns=org.apache.cat
 #### 2.连接服务器失败报错，但是报错ip和远程ip不一致
 升级到HotSecondsServer-future2版本以上，然后在服务端加上启动参数 -Djava.rmi.server.hostname=远程ip
 
-### 三. 热加载任何一个类都失败
+### 三. 热加载任何一个类都失败(也有可能提示成功但是任何一个类都没有生效)
 连接远程正常，但是热加载任何一个类报错fail或者报错Can't find classloader in server,please check hot-seconds-remote.xml，一般是hot-seconds-remote.xml中的classloader配错了，可以远程断点，然后随便找个类A，看看A.class.getClassLoader()是哪个，填到配置文件即可。
