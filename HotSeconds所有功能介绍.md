@@ -39,6 +39,9 @@ IDEA最新版UI在1.8.6之前的版本Debug旁边显示不出来，其他地方�
 
 <img src="https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/wiki/config.png" width="600" height="400" />
 
+
+<br><br>
+
 **路径映射(Path mappings)** 
 - class: 可以不用配置，默认上传到服务器的remote_src目录
 - 资源文件: 需要配置本地哪些文件上传到服务器的哪个目录
