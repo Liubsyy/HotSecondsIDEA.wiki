@@ -145,7 +145,24 @@ https://github.com/Liubsyy/HotSecondsExtension
 ## 2.10快捷键
 在Keymap->Plugins->HotSecondsClient里面可以自定义快捷键，建议设置HotSeconds Start/Stop和Hot swap this file的快捷键<br>
 <img src="https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/keymap.png" width="600" height="300" />
-<br><br>以下是我个人的一些快捷键设置(我把IDEA默认的快捷键冲突的都删掉了，IDEA默认的快捷键我觉得并无大用，还占用坑位)，仅供参考: 
+
+<br>
+
+所有快捷键关键字如下
+| 功能 |  关键字(可设置快捷键) |
+| ------ |  ------ |
+|热部署开关 |  HotSeconds Start/Stop |
+|热部署当前文件 | Hot swap this file |
+|远程编译并热部署文件| Remote compilation and Hot swap |
+|热部署整个jar| Hot deploy the JAR to remote |
+|远程执行方法  |Run method on remote server |
+|批量热部署修改文件弹框 | Batch Hot Reloading Modified Files |
+|增加连接的IP | Add IP |
+|弹出所有可连接的ip| ip list |
+|弹出设置框| settings |
+
+
+<br>以下是我个人的一些快捷键设置(我把IDEA默认的快捷键冲突的都删掉了，IDEA默认的快捷键我觉得并无大用，还占用坑位)，仅供参考: 
 >Command+~ : HotSeconds Start/Stop
 >
 >Command+1 : Hot swap this file
