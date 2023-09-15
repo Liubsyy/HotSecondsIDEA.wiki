@@ -76,13 +76,13 @@ IDEA最新版UI在1.8.6之前的版本Debug旁边显示不出来，其他地方�
 <br>
 前者是将整个jar的所有class热部署的服务器，后者只热更新选中的class。
 <br>
-<img src="https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/wiki/hotjar.png" width="500" height="500" />
+<img src="https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/wiki/hotjar.png" width="400" height="400" />
 
 
 ### 2.3.4 远程编译并热部署
 在java文件上右键选中 Hot swap this file to remote，会在本地编译然后热更新到远程，但是有的时候本地编译并不方便，比如本地和远程服务器的JDK版本可能存在巨大的差异，这个时候就需要远程编译了。
 <br>
-<img src="https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/wiki/remotecompilation.png" width="500" height="300" />
+<img src="https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/wiki/remotecompilation.png" width="400" height="350" />
 
 在java文件上右键，选择Remote compilation and hot swap 可以在远端编译并热更新。
 
@@ -90,17 +90,12 @@ IDEA最新版UI在1.8.6之前的版本Debug旁边显示不出来，其他地方�
 ## 2.4 批量热部署
 最低版本要求: HotSecondsClient1.8.0+HotSecondsServer-future
 <br>
-点击HotSecondsClient控制台上的批量热部署按钮，弹出批量热部署修改的文件的面板，可以将修改的文件批量热部署到远程。
+点击HotSecondsClient控制台上的批量热部署按钮，弹出批量热部署修改的文件的面板，可以将修改的文件批量热部署到远程，HotSecondsClient1.8.3增加了Git/SVN差异文件热部署。
 <br>
 其中resource同2.3.2，也是需要配置Path mappings。
 <br>
 <img src="https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/wiki/batch_hot_reloading.png" width="600" height="400" />
 
-<br>
-
-* HotSecondsClient1.8.3增加了Git/SVN差异文件热部署.
-
-<br>
 
 ## 2.5 自动热部署
 在配置框中选中Auto deployment，只要修改了资源文件并保存，就可以将资源文件自动热部署到远程服务器。
@@ -108,6 +103,7 @@ IDEA最新版UI在1.8.6之前的版本Debug旁边显示不出来，其他地方�
 
 ## 2.6 远程执行函数
 在静态无参函数上，右键，选择Run method on remote server，可以在远程服务器上触发这个函数并返回到本地控制台，如果是对象会转换成json字符串。
+<br>
 <img src="https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/wiki/remotemethod.png" width="600" height="400" />
 
 那么如果是非静态，或者有参数的方法该如何调用呢？
