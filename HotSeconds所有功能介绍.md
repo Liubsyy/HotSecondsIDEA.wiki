@@ -22,13 +22,11 @@
 
 在IDEA的Plugins->Marketplace中搜索HotSecondsClient，下载安装即可
 
-![](https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/wiki//marketplace.png)
+<img src="https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/wiki/marketplace.png" width="600" height="400" />
 
+<br>安装完后，底部可以看到HotSecondsClient控制台，另外在Run菜单和Debug旁边也有快捷按钮，但是控制台是最全的
 
-安装完后，底部可以看到HotSecondsClient控制台，另外在Run菜单和Debug旁边也有快捷按钮，但是控制台是最全的
-
-![](https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img//wiki/consoleview.png)
-
+<img src="https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/wiki/consoleview.png" width="800" height="400" />
 
 
 IDEA最新版UI在1.8.6之前的版本Debug旁边显示不出来，其他地方都是有的，但是1.8.6以及之后的版本最新版UI和旧版UI完全同步了。
@@ -39,7 +37,7 @@ IDEA最新版UI在1.8.6之前的版本Debug旁边显示不出来，其他地方�
 
 点击HotSecondsClient控制台->HotSeconds Settings->Settings，弹出配置框，可以配置远程ip，端口和路径映射
 
-![](https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/wiki/config.png)
+<img src="https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/wiki/config.png" width="600" height="400" />
 
 **路径映射(Path mappings)** 
 - class: 可以不用配置，默认上传到服务器的remote_src目录
@@ -49,7 +47,7 @@ IDEA最新版UI在1.8.6之前的版本Debug旁边显示不出来，其他地方�
 <br>
 配置完之后，点击Start HotSeconds连接远程服务器，连接成功之后，会出现批量热部署的按钮。
 
-![](https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/wiki/startup.png)
+<img src="https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/wiki/startup.png" width="600" height="400" />
 
 
 ## 2.3 单文件热更新
@@ -57,14 +55,14 @@ IDEA最新版UI在1.8.6之前的版本Debug旁边显示不出来，其他地方�
 ### 2.3.1 java文件热更新
 
 在打开的java文件上右键，选中 Hot swap this file to remote，会先编译，编译完后会将class文件(包括内部类)热更新到远程服务器
-![](https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/wiki/hotswapfile.png)
+<img src="https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/wiki/hotswapfile.png" width="600" height="400" />
 
 如果没有语法错误，但是遇到编译失败，可以先Build一下工程，再试一下热更新。
 
 ### 2.3.2 资源文件热更新
 在资源文件上右键也可以选择 Hot swap this file to remote，那么资源文件是怎么实现热部署的呢？
 这里是根据Path mappings中的路径映射，将本地的资源文件热部署到远程对应目录
-![](https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/wiki/config.png)
+<img src="https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/wiki/config.png" width="600" height="400" />
 
 但是资源文件非常复杂，比如xml ,html, css, js，properties等等文件，框架也非常的多，又是怎么实现热部署的呢？
 <br>
@@ -75,13 +73,13 @@ IDEA最新版UI在1.8.6之前的版本Debug旁边显示不出来，其他地方�
 在打开的jar上面右键，可以看到两个选项，Hot deploy the Jar to remote 和 Hot swap this file to remote。
 <br>
 前者是将整个jar的所有class热部署的服务器，后者只热更新选中的class。
-![](https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/wiki/hotjar.png)
+<img src="https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/wiki/hotjar.png" width="600" height="400" />
 
 
 ### 2.3.4 远程编译并热部署
 在java文件上右键选中 Hot swap this file to remote，会在本地编译然后热更新到远程，但是有的时候本地编译并不方便，比如本地和远程服务器的JDK版本可能存在巨大的差异，这个时候就需要远程编译了。
 <br>
-![](https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/wiki/remotecompilation.png)
+<img src="https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/wiki/remotecompilation.png" width="600" height="400" />
 
 在java文件上右键，选择Remote compilation and hot swap 可以在远端编译并热更新。
 
@@ -92,7 +90,7 @@ IDEA最新版UI在1.8.6之前的版本Debug旁边显示不出来，其他地方�
 点击HotSecondsClient控制台上的批量热部署按钮，弹出批量热部署修改的文件的面板，可以将修改的文件批量热部署到远程。
 <br>
 其中resource同2.3.2，也是需要配置Path mappings。
-![](https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/wiki/batch_hot_reloading.png)
+<img src="https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/wiki/batch_hot_reloading.png" width="600" height="400" />
 
 <br>
 
@@ -102,12 +100,11 @@ IDEA最新版UI在1.8.6之前的版本Debug旁边显示不出来，其他地方�
 
 ## 2.5 自动热部署
 在配置框中选中Auto deployment，只要修改了资源文件并保存，就可以将资源文件自动热部署到远程服务器。
-![](https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/wiki/auto_hot.png)
-
+<img src="https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/wiki/auto_hot.png" width="600" height="400" />
 
 ## 2.6 远程执行函数
 在静态无参函数上，右键，选择Run method on remote server，可以在远程服务器上触发这个函数并返回到本地控制台，如果是对象会转换成json字符串。
-![](https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/wiki/remotemethod.png)
+<img src="https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/wiki/remotemethod.png" width="600" height="400" />
 
 那么如果是非静态，或者有参数的方法该如何调用呢？
 <br>
