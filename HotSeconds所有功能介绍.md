@@ -141,6 +141,23 @@ https://github.com/Liubsyy/HotSecondsExtension
 
 ![multiIp.png](https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/wiki/multiIp.png)
 
+
+## 2.10快捷键
+在Keymap->Plugins->HotSecondsClient里面可以自定义快捷键，建议设置HotSeconds Start/Stop和Hot swap this file的快捷键<br>
+<img src="https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/keymap.png" width="600" height="300" />
+<br><br>以下是我个人的一些快捷键设置(我把IDEA默认的快捷键冲突的都删掉了，IDEA默认的快捷键我觉得并无大用，还占用坑位)，仅供参考: 
+>Command+~ : HotSeconds Start/Stop
+>
+>Command+1 : Hot swap this file
+>
+>Command+2 : Remote compilation and Hot swap
+>
+>Command+3 : Batch Hot Reloading Modified Files
+>
+>Command+Right-Click : Run method on remote server
+>
+>Command+0 : settings
+
 # 3.支持范围
 
 ## 3.1 插件内核支持范围
