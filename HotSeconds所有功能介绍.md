@@ -98,7 +98,7 @@
 
 
 ## 2.5 自动热部署
-在配置框中选中Auto deployment，只要修改了资源文件并保存，就可以将资源文件自动热部署到远程服务器。
+在配置框中选中Auto deployment，只要修改了资源文件并保存，就可以将资源文件自动热部署到远程服务器，不过建议还是用2.3.2单文件热部署(设置快捷键)+2.4批量热部署修改文件，因为自动热部署的时候可能你代码还没写完。<br>
 <img src="https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/wiki/auto_hot.png" width="600" height="400" />
 
 ## 2.6 远程执行函数
