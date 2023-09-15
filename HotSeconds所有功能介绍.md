@@ -31,9 +31,7 @@
 
 
 
-IDEA最新版UI在Debug旁边显示不出来，其他地方都是有的
-
-![](https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/wiki/newui.png)
+IDEA最新版UI在1.8.6之前的版本Debug旁边显示不出来，其他地方都是有的，但是1.8.6以及之后的版本最新版UI和旧版UI完全同步了。
 
 
 
