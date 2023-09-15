@@ -24,12 +24,9 @@
 
 <img src="https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/wiki/marketplace.png" width="600" height="400" />
 
-<br>安装完后，底部可以看到HotSecondsClient控制台，另外在Run菜单和Debug旁边也有快捷按钮，但是控制台是最全的
+<br>安装完后，底部可以看到HotSecondsClient控制台，另外在Run菜单和Debug旁边也有快捷按钮，但是控制台是最全的，HotSecondsClient1.8.6兼容了最新版UI在Debug旁边的头像按钮的显示。
 
 <img src="https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/wiki/consoleview.png" width="600" height="320" />
-
-
-IDEA最新版UI在1.8.6之前的版本Debug旁边显示不出来，其他地方都是有的，1.8.6已经支持最新版UI了。
 
 
 
