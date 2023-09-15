@@ -142,7 +142,7 @@ https://github.com/Liubsyy/HotSecondsExtension
 ![multiIp.png](https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/wiki/multiIp.png)
 
 
-## 2.10快捷键
+## 2.10 快捷键
 在Keymap->Plugins->HotSecondsClient里面可以自定义快捷键，建议设置HotSeconds Start/Stop和Hot swap this file的快捷键<br>
 <img src="https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/keymap.png" width="600" height="300" />
 
