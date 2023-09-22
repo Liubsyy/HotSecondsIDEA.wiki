@@ -209,7 +209,27 @@ Java和普通脚本语言不一样，运行的字节码已经加载到内存里�
 成熟一点的开源工具可以用arthas，底层也是基于Instrument API，不能修改/新增字段和方法。
 
 
-# 4.未来
+# 4. 使用例子展示
+
+**这里用几个gif动图演示一下热部署的一些功能:** <br><br>
+增加Spring注入字段和SpringMVC函数<br><br>
+<img src="https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/gif/springmvc1.gif" width="960" height="560" />
+
+<br>
+
+热更新MyBatis<br><br>
+<img src="https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/gif/mybatis1.gif" width="960" height="560" />
+
+<br>
+
+多文件批量热更新<br><br>
+<img src="https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/gif/batchhot.gif" width="960" height="560" />
+
+
+
+<br><br>
+
+# 5. 未来
 
 + 不断更新和完善新框架和市面流行框架的热部署，把扩展包做成一个新的项目
 + 支持更高版本JDK的热部署
