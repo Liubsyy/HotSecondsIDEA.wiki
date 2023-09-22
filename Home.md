@@ -1,4 +1,4 @@
-欢迎来到HotSeconds的宇宙中心，使用HotSeconds可以让你的效率提升数十倍甚至数百倍
+欢迎来到HotSeconds的宇宙中心，使用HotSeconds可以让你的开发效率得到质的飞跃
 
 ## HotSeconds 能做什么？
 1. Java远程热部署代码，包括修改代码块，新增字段，新增方法，新增类，以及动态代理类。
