@@ -213,7 +213,7 @@ Java和普通脚本语言不一样，运行的字节码已经加载到内存里�
 
 **这里用几个gif动图演示一下热部署的一些功能:** <br><br>
 增加Spring注入字段和SpringMVC函数<br><br>
-<img src="https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/gif/springmvc1.gif" width="960" height="560" />
+<img src="https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/gif/springmvc1.gif" width="960" height="550" />
 
 <br>
 
