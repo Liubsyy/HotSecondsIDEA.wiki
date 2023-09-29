@@ -2,7 +2,7 @@
 本文主要介绍Java一键秒级远程热部署插件HotSeconds的使用，HotSeconds分为HotSecondsClient和HotSecondsServer，HotSecondsClient是IDEA插件，可以在插件市场下载，HotSecondsServer是服务端javaagent插件，主要实现对服务端的热部署。
 
 ### 远程热部署的难点是什么？
-远程热部署的难点是，热更新类任意增删字段和方法，热更新任意资源文件，热更新类之后刷新缓存，秒级生效，一键操作，远程热部署支持。
+热加载仅仅是热更新class文件，但是远程热部署需要整合类热加载，热更新资源文件，热更新类之后刷新缓存，秒级生效，一键操作，远程热部署支持等一些列的功能
 1. 热加载类: 包括修改代码，新增字段，新增方法，新增类，修改动态代理类等等
 2. 热更新资源文件: 比较常见的比如mybatis的xml，自定义加载的xml或者properties，当然还有各种框架的html/css/js等，只要你愿意你可以扩展任意资源文件热更新
 3. 热更新类之后刷新缓存: 比如Spring bean新增一个Autowired的字段，或者SpringMVC新增一个@RequestMapping函数，这些已经不是热加载一个类的范畴了，需要刷新缓存/上下文。
