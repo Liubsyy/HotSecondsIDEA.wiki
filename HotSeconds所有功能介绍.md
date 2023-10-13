@@ -45,10 +45,7 @@
 - jar包：需要配置，服务器检测到jar包上传时会热加载每个class
 
 <br>
-配置完之后，点击Start HotSeconds连接远程服务器，连接成功之后，会出现批量热部署的按钮。
-<br>
-<img src="https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/wiki/startup.png" width="600" height="300" />
-
+配置完之后，点击Start HotSeconds连接远程服务器，连接的远程ip为HotSecondsClient控制台的tab页签的ip，如果没有tab页签，读取的是hot-seconds.xml中的ip
 
 ## 2.3 单文件热更新
 
