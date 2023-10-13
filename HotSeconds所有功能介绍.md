@@ -139,12 +139,16 @@ https://github.com/Liubsyy/HotSecondsExtension
 ![language.png](https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/wiki/language.png)
 
 
-## 2.9 多IP支持
-远程服务端机器比较多，可以添加和管理IP，这样不用来回改IP。
+## 2.9 多ip+port连接支持
+远程服务端机器比较多，可以添加和管理不同的远程连接源
 
+![more_connections.png](https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/wiki/more_connections.png)
 
-![multiIp.png](https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/wiki/multiIp.png)
+![more_connections_dialog.png](https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/wiki/more_connections_dialog.png)
 
+<br>添加完之后就可以在设置里面看到所有的连接源了，可以选择不同的远程连接源进行连接和热部署
+
+![more_connections_display.png](https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/wiki/more_connections_display.png)
 
 ## 2.10 快捷键
 在Keymap->Plugins->HotSecondsClient里面可以自定义快捷键，建议设置HotSeconds Start/Stop和Hot swap this file的快捷键<br>
