@@ -17,7 +17,7 @@
 ## 2.1 插件安装
 
 ### 2.1.1 HotSecondsServer安装
-[点击这里-HotSecondsServer安装](https://github.com/Liubsyy/HotSecondsIDEA/blob/master/install/%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3.md)
+[点击这里-HotSecondsServer安装](https://github.com/Liubsyy/HotSecondsIDEA/blob/master/install/%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3.md#Server端安装)
 
 ### 2.1.2 HotSecondsClient安装
 
