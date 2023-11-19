@@ -103,13 +103,35 @@
 最初的版本是对所有文件包括class都自动热部署的，只要监听到目录文件变化就自动热部署，但是后面发现事与愿违，比如build工程或者切换分支的时候也会自动热部署不需要的东西，所以后面的版本就禁用class自动热部署了，因为2.3.1热更新+快捷键完全可以取代自动热部署。
 
 
-## 2.6 远程执行函数
-在静态无参函数上，右键，选择Run method on remote server，可以在远程服务器上触发这个函数并返回到本地控制台，如果是对象会转换成json字符串。
+## 2.6 获取远程字段&远程执行函数
+
+### 2.6.1 获取远程字段
+在类的字段上右键选择Get value from server，可以获取远程的字段值到本地<br>
+<img src="https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/rValue.png" width="400" height="100"/>
+
+如果是静态字段，直接返回结果到HotSecondsClient控制台，如果是非静态字段，会弹出当前类的所有对象实例，选中后会获取该对象的字段值到本地。<br>
+<img src="https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/rValue_obj.png" width="400" height="200"/>
+
+### 2.6.2 远程执行函数
+
+在函数上，右键，选择Run method on remote server，可以在远程服务器上触发这个函数并返回到本地控制台，如果是对象会转换成json字符串。
 <br>
 <img src="https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/wiki/remotemethod.png" width="600" height="400" />
 
-那么如果是非静态，或者有参数的方法该如何调用呢？
+分四种情况，静态，非静态，有参数，无参数的，这里的参数仅限于int,byte,short,long,double,float,boolean,char和String类型<br>
+- 静态无参：最万能的方法，可以调用一切函数
+- 静态有参：会弹出输入参数框，每个参数用英文,隔开，String类型不需要引号
+- 非静态无参：会弹出当前类的所有对象实例，选择后触发方法返回结果到本地
+- 非静态有参：会弹出输入参数框，并选择类的所有对象实例中的一个，触发方法返回结果到本地
+
+<img src="https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/rMethodobj.png" width="500" height="400" />
+
+
 <br>
+
+**那么如果是参数复杂的函数该如何调用呢?**
+<br>
+参数是对象形式的复杂函数，手动输入参数也挺费劲的，因为一切是为了让使用更简单，所以我也就没有设计成输入的方式，
 可以写一个静态无参函数，然后调用需要的函数就行了，改完代码先远程热部署，再远程执行函数，针对查看内存变量和在沙箱环境下修复线上数据，是非常方便的。
 <br><br>
 
