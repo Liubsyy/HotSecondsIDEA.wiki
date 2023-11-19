@@ -106,19 +106,21 @@
 ## 2.6 获取远程字段&远程执行函数
 
 ### 2.6.1 获取远程字段
-在类的字段上右键选择Get value from server，可以获取远程的字段值到本地<br>
+需要升级到HotSecondsServer-future3+HotSecondsClient1.10.0版本<br>
+在类的字段上右键选择Get value from server，可以获取远程的字段值到本地
+<br>
 <img src="https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/rValue.png" width="400" height="100"/>
 
-如果是静态字段，直接返回结果到HotSecondsClient控制台，如果是非静态字段，会弹出当前类的所有对象实例，选中后会获取该对象的字段值到本地。<br>
+如果是静态字段，直接返回结果到HotSecondsClient控制台，如果是非静态字段，会弹出当前类的所有对象实例，选中后会获取该对象的字段值到本地。
+<br>
 <img src="https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/rValue_obj.png" width="400" height="200"/>
 
 ### 2.6.2 远程执行函数
-
 在函数上，右键，选择Run method on remote server，可以在远程服务器上触发这个函数并返回到本地控制台，如果是对象会转换成json字符串。
 <br>
 <img src="https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/wiki/remotemethod.png" width="600" height="400" />
 
-分四种情况，静态，非静态，有参数，无参数的，这里的参数仅限于int,byte,short,long,double,float,boolean,char和String类型<br>
+<br>这里分四种情况，静态，非静态，有参数，无参数的，这里的参数仅限于int,byte,short,long,double,float,boolean,char和String类型，除了静态无参方式，其他方式都需要升级到HotSecondsServer-future3+HotSecondsClient1.10.0版本<br><br>
 - 静态无参：最万能的方法，可以调用一切函数
 - 静态有参：会弹出输入参数框，每个参数用英文,隔开，String类型不需要引号
 - 非静态无参：会弹出当前类的所有对象实例，选择后触发方法返回结果到本地
@@ -126,10 +128,7 @@
 
 <img src="https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/rMethodobj.png" width="500" height="400" />
 
-
-<br>
-
-**那么如果是参数复杂的函数该如何调用呢?**
+<br>**那么如果是参数复杂的函数该如何调用呢?**
 <br>
 参数是对象形式的复杂函数，手动输入参数也挺费劲的，因为一切是为了让使用更简单，所以我也就没有设计成输入的方式，
 可以写一个静态无参函数，然后调用需要的函数就行了，改完代码先远程热部署，再远程执行函数，针对查看内存变量和在沙箱环境下修复线上数据，是非常方便的。
