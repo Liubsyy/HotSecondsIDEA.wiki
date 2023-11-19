@@ -126,7 +126,7 @@
 - 非静态无参：会弹出当前类的所有对象实例，选择后触发方法返回结果到本地
 - 非静态有参：会弹出输入参数框，并选择类的所有对象实例中的一个，触发方法返回结果到本地
 
-<img src="https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/rMethodins.png" width="400" height="350" />
+<img src="https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/rMethodins.png" width="450" height="370" />
 
 <br>**那么如果是参数复杂的函数该如何调用呢?**
 <br>
