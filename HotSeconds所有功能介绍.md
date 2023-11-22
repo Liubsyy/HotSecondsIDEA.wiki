@@ -139,8 +139,8 @@
 
 ## 2.7 插件扩展
 每个公司都有自己的框架，市面上的新框架也有很多，本插件能兼容万物，可以扩展热更新文件的前置逻辑和后置逻辑，从这一点上来看，本插件能热部署整个世界一切的一切。
-复制HotSecondsServer.zip中的IHotExtHandler.java到你的项目，实现这个接口，然后在hot-seconds-remote.xml里面配置上你的类名就可以了，这样像一些需要刷新缓存和上下文的逻辑就可以触发。
-<br>IHotExtHandler接口有两个函数，preHandle和afterHandle，前者是同步执行，后者是异步执行的。
+复制HotSecondsServer.zip中的IHotExtHandler.java到你的项目，实现这个接口，然后在hot-seconds-remote.xml里面配置上你的类名就可以了，这样热部署的时候一些需要刷新缓存和上下文的逻辑就可以触发。
+<br>IHotExtHandler接口有两个函数，preHandle和afterHandle，前者是同步触发执行，后者是异步触发执行的。
 
 >void preHandle(ClassLoader classLoader, String path, byte[] content);
 >
