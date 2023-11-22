@@ -66,7 +66,7 @@
 
 但是资源文件非常复杂，比如xml ,html, css, js，properties等等文件，框架也非常的多，又是怎么实现热部署的呢？
 <br>
-路径映射只是将文件上传到服务器端，真正生效的是上传完之后刷新资源文件的缓存的逻辑，这就涉及到插件扩展，本插件内核集成了MyBatis和MyBatis Plus的xml的热更新，更多的资源文件热更新，详见插件扩展。
+路径映射只是将文件上传到服务器端，真正生效的是上传完之后刷新资源文件的缓存的逻辑，这就涉及到插件扩展，本插件内核集成了MyBatis和MyBatis Plus的xml的热更新，更多的资源文件热更新，详见[插件扩展](https://github.com/Liubsyy/HotSecondsIDEA/wiki/HotSeconds%E6%89%80%E6%9C%89%E5%8A%9F%E8%83%BD%E4%BB%8B%E7%BB%8D#27-%E6%8F%92%E4%BB%B6%E6%89%A9%E5%B1%95)。
 
 ### 2.3.3 jar包热更新
 
