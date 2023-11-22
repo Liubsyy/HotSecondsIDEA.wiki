@@ -146,6 +146,8 @@
 >
 >void afterHandle(ClassLoader classLoader, Class<?> classz, String path, byte[] content);
 
+有的时候需要获取Spring上下文或者框架某个对象实例该怎么做呢？要么是自己维护一套，要么是通过构造函数插桩字节码的方式，不过这里还是推荐用我另一个项目[FindInstancesOfClass](https://github.com/Liubsyy/FindInstancesOfClass)，直接根据Class就能获取所有内存中的对象实例，无需辅助和维护。
+
 更多的框架支持详见扩展项目：
 https://github.com/Liubsyy/HotSecondsExtension
 
