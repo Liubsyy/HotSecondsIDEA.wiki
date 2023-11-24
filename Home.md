@@ -1,11 +1,20 @@
-**欢迎来到HotSeconds的宇宙中心，使用HotSeconds可以让你的开发效率得到质的飞跃。** <br>
+**欢迎来到HotSeconds的宇宙中心，使用HotSeconds可以让你的开发效率得到质的飞跃。** 
 
+
+## HotSeconds简介
 HotSeconds是一款Java远程热部署的插件，分为HotSecondsClient和HotSecondsServer，理论上来说可以热更新任何文件(java,xml,html,css,js等)，也支持常用框架(Spring,MyBatis)的热更新，可以节省大量的打包->部署->启动的时间。<br>
 目前支持Java8，Java11和Java17。
 
-<br>
+### HotSeconds 能做什么？
+1. Java远程热部署代码，包括修改代码块，新增字段，新增方法，新增类，以及动态代理类。
+2. 支持热部署jar包中的.class和热部署整个jar包。
+3. 支持一些资源文件的上传和热部署（需要刷新缓存逻辑）。
+4. 支持单文件热更新,  批量热部署修改的文件，批量热部署git/svn差异文件，支持远程编译，支持自动热部署资源文件。
+4. 支持一些框架的热更新，比如Spring, SpringMVC，SpringBoot，MyBatis等。
+5. 支持远程执行静态无参函数功能（非静态和有参函数都可以通过静态无参函数调用），这样不用调HTTP和RPC接口就能触发某代码，结果会返回到控制台，配合热部署代码可以做到上天入地无所不能。
+6. 支持自定义扩展，这才是广义上的热部署，以兼容第三方框架多少论成败只是“术”，而以不变应万变让每个人都能为所欲为扩展，才是“道”。
 
-**本插件会持续不断的更新迭代支持，点亮Star关注本项目不迷路，带你装逼带你飞，上车 ！！！**
+
 
 ## 最新功能
 - HotSecondsClient-1.10.0+HotSecondsServer-future3版本支持 [获取远程字段值](https://github.com/Liubsyy/HotSecondsIDEA/wiki/HotSeconds%E6%89%80%E6%9C%89%E5%8A%9F%E8%83%BD%E4%BB%8B%E7%BB%8D#261-%E8%8E%B7%E5%8F%96%E8%BF%9C%E7%A8%8B%E5%AD%97%E6%AE%B5)，[远程执行方法2.0](https://github.com/Liubsyy/HotSecondsIDEA/wiki/HotSeconds%E6%89%80%E6%9C%89%E5%8A%9F%E8%83%BD%E4%BB%8B%E7%BB%8D#262-%E8%BF%9C%E7%A8%8B%E6%89%A7%E8%A1%8C%E5%87%BD%E6%95%B0)
@@ -17,14 +26,7 @@ HotSeconds是一款Java远程热部署的插件，分为HotSecondsClient和HotSe
 
 
 
-## HotSeconds 能做什么？
-1. Java远程热部署代码，包括修改代码块，新增字段，新增方法，新增类，以及动态代理类。
-2. 支持热部署jar包中的.class和热部署整个jar包。
-3. 支持一些资源文件的上传和热部署（需要刷新缓存逻辑）。
-4. 支持单文件热更新,  批量热部署修改的文件，批量热部署git/svn差异文件，支持远程编译，支持自动热部署资源文件。
-4. 支持一些框架的热更新，比如Spring, SpringMVC，SpringBoot，MyBatis等。
-5. 支持远程执行静态无参函数功能（非静态和有参函数都可以通过静态无参函数调用），这样不用调HTTP和RPC接口就能触发某代码，结果会返回到控制台，配合热部署代码可以做到上天入地无所不能。
-6. 支持自定义扩展，这才是广义上的热部署，以兼容第三方框架多少论成败只是“术”，而以不变应万变让每个人都能为所欲为扩展，才是“道”。
+
 
 ## 文档链接
 - [所有功能介绍](https://github.com/Liubsyy/HotSecondsIDEA/wiki/HotSeconds%E6%89%80%E6%9C%89%E5%8A%9F%E8%83%BD%E4%BB%8B%E7%BB%8D)
