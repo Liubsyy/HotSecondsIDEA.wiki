@@ -4,6 +4,11 @@
 HotSeconds是一款Java远程热部署的插件，分为HotSecondsClient和HotSecondsServer，理论上来说可以热更新任何文件(java,xml,html,css,js等)，也支持常用框架(Spring,MyBatis)的热更新，可以节省大量的打包->部署->启动的时间。<br>
 目前支持Java8，Java11和Java17。
 
+<br>
+
+**本插件会持续不断的更新迭代支持，点亮Star关注本项目不迷路，带你装逼带你飞，上车！！！**
+
+<br>
 
 ### 最新功能预览
 - HotSecondsClient-1.10.0+HotSecondsServer-future3版本支持 [获取远程字段值](https://github.com/Liubsyy/HotSecondsIDEA/wiki/HotSeconds%E6%89%80%E6%9C%89%E5%8A%9F%E8%83%BD%E4%BB%8B%E7%BB%8D#261-%E8%8E%B7%E5%8F%96%E8%BF%9C%E7%A8%8B%E5%AD%97%E6%AE%B5)，[远程执行方法2.0](https://github.com/Liubsyy/HotSecondsIDEA/wiki/HotSeconds%E6%89%80%E6%9C%89%E5%8A%9F%E8%83%BD%E4%BB%8B%E7%BB%8D#262-%E8%BF%9C%E7%A8%8B%E6%89%A7%E8%A1%8C%E5%87%BD%E6%95%B0)
