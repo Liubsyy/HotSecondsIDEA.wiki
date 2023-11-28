@@ -205,11 +205,25 @@ https://github.com/Liubsyy/HotSecondsExtension
 
 
 ## 2.11 代理服务器
-针对k8s/docker/虚拟机，如果本地不能连接容器内的机器，该怎么实现远程热部署呢？这个时候就需要代理服务器了
+针对k8s/docker/虚拟机，如果本地不能连接容器内的机器，该怎么实现远程热部署呢？这个时候就需要代理服务器了。<br>
+代理服务器原理是，将本地的消息发到代理服务器，然后由代理服务器转发到各个容器服务器，这样只需要一台代理服务器和一个暴露端口即可实现内网集群热部署。
 
 ```
-本地 ---------> 代理服务器  ---------> 容器服务器
+本地 ---------> 代理服务器  ---------> 各个容器目标服务器
 ```
+
+需要满足三个基本条件
+- 本地能连接代理服务器
+- 代理服务器能连接容器服务器
+- 如果代理服务器也是容器，且通过宿主机映射端口到代理服务器，那么要保证宿主机暴露端口=映射的代理服务器端口
+
+有了这三个条件就可以设置代理服务器了，首先在代理服务器上解压缩[HotSecondsProxy.zip](https://github.com/Liubsyy/HotSecondsIDEA/blob/master/install/proxyserver.md)，修改proxy-config.xml文件，其中host是暴露给HotSecondsClient连接的ip，然后执行start.sh启动，可关闭终端后台运行。
+
+HotSecondsServer要保证在future4版本及以上，HotSecondsClient要保证在1.10.3版本及以上，然后在HotSecondsClient -> Settings -> Proxy Server中可以设置代理服务器和端口（直接填宿主机ip和暴露的端口），开启后，其他使用方式不变，连接的目标服务器（目标服务器不是代理服务器）都填内网ip和port就行，相当于是基于代理服务器的ip去连接各个目标服务器和发数据。
+
+<br>
+
+
 
 # 3.支持范围
 
