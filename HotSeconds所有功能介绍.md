@@ -219,7 +219,7 @@ https://github.com/Liubsyy/HotSecondsExtension
 
 有了这三个条件就可以设置代理服务器了，首先在代理服务器上解压缩[HotSecondsProxy.zip](https://github.com/Liubsyy/HotSecondsIDEA/blob/master/install/proxyserver.md)，修改proxy-config.xml文件，其中host是暴露给HotSecondsClient连接的ip，然后执行start.sh启动，可关闭终端后台运行。
 
-HotSecondsServer要保证在future4版本及以上，HotSecondsClient要保证在1.10.3版本及以上，然后在HotSecondsClient -> Settings -> Proxy Server中可以设置代理服务器和端口（直接填宿主机ip和暴露的端口），开启后，其他使用方式不变，连接的目标服务器（目标服务器不是代理服务器）都填内网ip和port就行，相当于是基于代理服务器的ip去连接各个目标服务器和发数据。
+HotSecondsServer要保证在future4版本及以上，HotSecondsClient要保证在1.10.3版本及以上，然后在HotSecondsClient -> Settings -> Proxy Server中可以设置代理服务器和端口（如果是宿主机映射直接填宿主机ip和暴露的端口），开启后，其他使用方式不变，连接的目标服务器（目标服务器不是代理服务器）都填内网ip和port就行，相当于是基于代理服务器的ip去连接各个目标服务器和发数据。
 
 <br>
 
