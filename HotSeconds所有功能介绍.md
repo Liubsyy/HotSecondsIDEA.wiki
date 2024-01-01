@@ -148,10 +148,11 @@
 
 有的时候需要获取Spring上下文或者框架某个对象实例该怎么做呢？要么是自己维护一套，要么是通过构造函数插桩字节码的方式，不过这里还是推荐用我另一个项目[FindInstancesOfClass](https://github.com/Liubsyy/FindInstancesOfClass)，直接根据Class就能获取所有内存中的对象实例，无需辅助和维护。
 
-更多的框架支持详见扩展项目：
-https://github.com/Liubsyy/HotSecondsExtension
 
-项目在不断的更新和完善中
+也可以使用HotSecondsExtension扩展包，这样可以不用重复造轮子，HotSecondsExtension是一些常用的组件/框架热更新，会持续不断更新...
+- HotSecondsExtension: [https://github.com/Liubsyy/HotSecondsExtension](https://github.com/Liubsyy/HotSecondsExtension)
+
+<br>
 
 ## 2.8 多语言支持
 
@@ -239,7 +240,7 @@ HotSecondsServer要保证在future4版本及以上，HotSecondsClient要保证�
 | MyBatis Plus                                 | 同MyBatis                        |
 | Freemarker<br/>Thymeleaf<br/>Velocity-Spring | 刷新缓存           
 
-也可以使用[HotSecondsExtension](https://github.com/Liubsyy/HotSecondsExtension)，这样可以不用重复造轮子，HotSecondsExtension是一些常用的组件/框架热更新，会持续不断更新...
+更多组件/框架支持请关注: [HotSecondsExtension](https://github.com/Liubsyy/HotSecondsExtension)
 
 ## 3.2 支持环境
 本插件支持本地热部署，以及远程热部署（测试和沙箱环境），线上不推荐用本插件进行热部署。
