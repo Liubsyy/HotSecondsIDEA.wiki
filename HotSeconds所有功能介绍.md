@@ -239,7 +239,7 @@ HotSecondsServer要保证在future4版本及以上，HotSecondsClient要保证�
 | MyBatis Plus                                 | 同MyBatis                        |
 | Freemarker<br/>Thymeleaf<br/>Velocity-Spring | 刷新缓存           
 
-更多的组件/框架热更新请关注扩展开源项目[HotSecondsExtension](https://github.com/Liubsyy/HotSecondsExtension)
+也可以使用[HotSecondsExtension](https://github.com/Liubsyy/HotSecondsExtension)，这样可以不用重复造轮子，HotSecondsExtension是一些常用的组件/框架热更新，会持续不断更新...
 
 ## 3.2 支持环境
 本插件支持本地热部署，以及远程热部署（测试和沙箱环境），线上不推荐用本插件进行热部署。
