@@ -106,7 +106,6 @@
 ## 2.6 获取远程字段&远程执行函数
 
 ### 2.6.1 获取远程字段
-需要升级到HotSecondsServer-future3+HotSecondsClient1.10.0版本<br>
 在类的字段上右键选择Get value from server，可以获取远程的字段值到本地
 <br>
 <img src="https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/rValue.png" width="400" height="100"/>
@@ -120,7 +119,7 @@
 <br>
 <img src="https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/wiki/remotemethod.png" width="600" height="400" />
 
-<br>这里分四种情况，静态，非静态，有参数，无参数的，这里的参数仅限于int,byte,short,long,double,float,boolean,char和String类型，除了静态无参方式，其他方式都需要升级到HotSecondsServer-future3+HotSecondsClient1.10.0版本
+<br>这里分四种情况，静态，非静态，有参数，无参数的，这里的参数仅限于int,byte,short,long,double,float,boolean,char和String类型
 - 静态无参：最万能的方法，可以调用一切函数
 - 静态有参：会弹出输入参数框，每个参数用英文,隔开，String类型不需要引号
 - 非静态无参：会弹出当前类的所有对象实例，选择后触发方法返回结果到本地
