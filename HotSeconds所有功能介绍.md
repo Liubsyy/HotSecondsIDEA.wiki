@@ -226,7 +226,7 @@
 - 代理服务器能连接容器服务器
 - 如果代理服务器也是容器，且通过宿主机映射端口到代理服务器，那么要保证宿主机暴露端口=映射的代理服务器端口
 
-有了这三个条件就可以设置代理服务器了，首先在代理服务器上解压缩[HotSecondsProxy.zip](https://github.com/Liubsyy/HotSecondsIDEA/blob/master/install/proxyserver.md)，修改proxy-config.xml文件，host填当前代理服务器的ip（填宿主机ip还是容器ip根据具体情况定），这个ip是暴露给HotSecondsClient进行TCP/IP连接的ip，然后执行start.sh启动，可关闭终端后台运行。
+有了这三个条件就可以设置代理服务器了，首先在代理服务器上解压缩[HotSecondsProxy.zip](https://github.com/Liubsyy/HotSecondsIDEA/blob/master/install/proxyserver.md)，修改proxy-config.xml文件，host填当前代理服务器的ip（记住是当前代理服务器ip，不是目标服务器ip，填宿主机ip还是自身容器ip根据具体情况定），这个ip是暴露给HotSecondsClient进行TCP/IP连接的ip，然后执行start.sh启动，可关闭终端后台运行。
 
 HotSecondsServer要保证在future4版本及以上，HotSecondsClient要保证在1.10.3版本及以上，然后在HotSecondsClient -> Settings -> Proxy Server中可以设置代理服务器和端口(填proxy-config.xml中的host和port)，开启后，其他使用方式不变，连接的目标服务器（目标服务器不是代理服务器）都填内网ip和port就行，相当于是基于代理服务器的ip去连接各个目标服务器和发数据。
 
