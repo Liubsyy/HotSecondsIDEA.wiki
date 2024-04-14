@@ -193,7 +193,7 @@
 |热部署整个jar| Hot deploy the JAR to remote |
 |远程执行方法  |Run method on remote server |
 |批量热部署修改文件弹框 | Batch Hot Reloading Modified Files |
-|增加连接的IP | Add IP |
+|增加更多的连接服务器 | More Connections  |
 |弹出所有可连接的ip| ip list |
 |弹出设置框| settings |
 |远程函数执行历史(可重新执行)| Remote Method History |
