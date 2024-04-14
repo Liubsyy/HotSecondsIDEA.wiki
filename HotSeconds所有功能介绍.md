@@ -196,7 +196,10 @@
 |增加连接的IP | Add IP |
 |弹出所有可连接的ip| ip list |
 |弹出设置框| settings |
-
+|远程函数执行历史(可重新执行)| Remote Method History |
+|偏好设置| preferences |
+|刷新static静态字段和代码块(热部署后才能触发)| Refresh static code |
+|代理服务器配置| Proxy config |
 
 <br>以下是我个人的一些快捷键设置(我把IDEA默认的快捷键冲突的都删掉了，IDEA默认的快捷键我觉得并无大用，还占用坑位)，仅供参考: 
 >Command+~ : HotSeconds Start/Stop
