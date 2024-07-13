@@ -54,7 +54,7 @@
 
 在打开的java文件上右键，选中 Hot swap this file to remote，会先编译，编译完后会将class文件(包括内部类)热更新到远程服务器
 <br>
-<img src="https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/wiki/hotswapfile.png" width="500" height="300" />
+<img src="https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/wiki/hotswapfile.png" width="500" height="306" />
 
 如果没有语法错误，但是遇到编译失败，可以先Build一下工程，再试一下热更新。
 
@@ -80,7 +80,7 @@
 ### 2.3.4 远程编译并热部署
 在java文件上右键选中 Hot swap this file to remote，会在本地编译然后热更新到远程，但是有的时候本地编译并不方便，比如本地和远程服务器的JDK版本可能存在巨大的差异，这个时候就需要远程编译了。
 <br>
-<img src="https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/wiki/remotecompilation.png" width="400" height="350" />
+<img src="https://github.com/Liubsyy/HotSecondsIDEA/blob/master/img/wiki/remotecompilation.png" width="500" height="334" />
 
 在java文件上右键，选择Remote compilation and hot swap 可以在远端编译并热更新。
 
